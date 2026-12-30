@@ -1,0 +1,42 @@
+Descobreix el Fai — Credits
+
+Photographs (public/images/)
+0.webp — Bar Arcís — https://www.biguesiriells.cat/img/galeria/imatge_grafica/arcis.JPG
+1.webp — Can Ribes, Claudefà (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:Bigues_i_Riells._Bigues._Can_Ribes_1.JPG
+2.webp — Sant Pere de Bigues, Claudefà (CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:Bigues_i_Riells._Bigues._Sant_Pere_de_Bigues_3.JPG
+3.webp — Bigues i Riells, Enciclopèdia Catalana — https://www.enciclopedia.cat/sites/default/files/media/FOTO/Bigues%20i%20Riells_20080327_CIC_9778.JPG
+4.webp — Can Traver — https://www.biguesiriells.cat/img/galeria/can-traver-exterior3.jpg
+5.webp — Can Traver — https://www.cantraver.es/wp-content/uploads/2022/04/slide-0.jpg
+6.webp — Cingles de Bertí, Blogger — https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiW6blGmeDN0jsPwWVlgJjTsQuQDw062krAHgUQ_E0U48S3mtvSDNxF7BEaTIHo6-TmCjjvTWMqvkTT629BnnErjaSqxUHhKOxX7QO9bMk4zJ4ZI5qtE5hf911p34m0w8-EaQUmglTXVQHg/s1600/17-Cingles-de-Bert%25C3%25AD.jpg
+7.webp — Church, Blogger — https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyp0-FDBMUhZOgbObW6Y3U9GxvWALo6UNVvNGiZfCa9dme631TJCJARhvZMtl8Vxm4qJyGOEkBuYUT9eUBC0zhpM6iUO6Ml2zPlzF91Ki63QxsQaAxDlrUvWBqMTc1eaYq-2btNZxr3i0/s400/1+pere.jpg
+8.webp — Gaudeix — https://www.biguesiriells.cat/img/galeria/gaudeix.PNG
+9.webp — La Nau — https://www.biguesiriells.cat/img/galeria/la_nau.JPG
+10.webp — Martin's — https://www.biguesiriells.cat/img/galeria/martins.jpg
+11.webp — La Mia Pizza — https://www.biguesiriells.cat/img/galeria/mia.jpg
+12.webp — Tenes river, Wikiloc — https://s2.wklcdn.com/image_43/1315997/63743815/42329135Master.jpg
+14.webp — Sant Miquel del Fai, Alberto-g-rovi (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Sant_Miquel_del_fai-2015_(1).JPG
+17.webp — Sant Miquel del Fai, Alberto-g-rovi (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Sant_Miquel_del_Fai-Bigues_i_Riells.JPG
+18.webp — Sant Miquel del Fai — https://www.biguesiriells.cat/img/galeria/sant_miquel_del_fai_2.jpg
+19.webp / vall.webp (artwork/original/vall-del-tenes.jpg, artwork/gimp/Vall.xcf) — Vall de Tenes, Miquel Pons Bassas (Mikipons, CC BY-SA 3.0) — https://commons.wikimedia.org/wiki/File:Vall_de_Tenes.jpg
+21.webp — Castell de Montbui, Tripadvisor — https://www.tripadvisor.es/Attraction_Review-g1026885-d23275977-Reviews-Castell_De_Montbui-Bigues_i_Riells_Catalonia.html
+25.webp — Castell de Montbui, Joandrés (CC BY-SA 4.0) — https://commons.wikimedia.org/wiki/File:Castell_de_Montbui_2022.jpg
+
+Audio (public/audio/tenes.mp3, original in artwork/original/ambient-fai.mp3) — Riera del Tenes, KILIB0T (converted to MP3; redistribution permission unverified)
+https://youtu.be/eJZgS-mkRck
+
+public/images/poster.webp — Render of the project’s own 3D model.
+
+3D model (artwork/blender/Montbui.blend, public/videos/montbui.mp4) — Castle of Montbui and Sant Mateu chapel, approximate reconstruction in Blender. Architectural references:
+https://www.enciclopedia.cat/catalunya-romanica/castell-de-montbui-bigues-i-riells
+https://patrimonicultural.diba.cat/element/recinte-del-castell-de-montbui
+Eduard Pérez — https://youtu.be/_VtNt16BzD8
+Josep Balius Planellas — https://youtu.be/-OBOwvfdiQE
+DISFRUTAMOS CAMINANDO SENDERISMO — https://www.youtube.com/shorts/yP6NIjG7Ta4
+
+Local history, nature and gastronomy:
+https://www.biguesiriells.cat/ca/coneixer-bir-4/historia-3.htm
+https://www.biguesiriells.cat/ca/coneixer-bir-4/patrimoni-cultural-7.htm
+https://www.biguesiriells.cat/ca/coneixer-bir-4/turisme-14/menjar-76.htm
+https://parcs.diba.cat/ca/web/cinglesberti/sant-miquel-del-fai
+https://www.cantraver.es/
+https://parcs.diba.cat/ca/web/l-informatiu/-/sant-miquel-del-fai-noves-actuacions-de-sanejament-de-la-cinglera-a-sant-miquel-del-fai-durant-el-tancament-hivernal-per-manteniment

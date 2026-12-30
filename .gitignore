@@ -1,0 +1,28 @@
+# Vite, dependències i proves
+node_modules/
+dist/
+dist-ssr/
+.vite/
+coverage/
+work/
+playwright-report/
+test-results/
+*.log
+*.tmp
+*.blend[0-9]*
+__pycache__/
+*.pyc
+
+# Configuració local
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Materials originals, docència i lliuraments
+*.zip
+
